@@ -3,8 +3,6 @@ _Version 0.1_ | 2023-06-26
 
 Reconciliation endpoint: https://verifier.globalnames.org/api/v1/reconcile
 
-Link to this documentation: [Reconciling taxonomic names in OpenRefine ](https://docs.google.com/document/d/1IIXT6fqecJg84OywTQrFBK0K-XYqA4XdjfH3UvQIbyQ/edit?usp=sharing)
-
 ## Existing OpenRefine Documentation
 * [OpenRefine user manual](https://openrefine.org/docs)
 * GBIF documentation about loading data and basic OpenRefine functionality (faceting, editing, etc.): [Use of OpenRefine](https://docs.gbif.org/course-data-mobilization/course-docs/OpenRefine-Exercise3c-EN.pdf)
