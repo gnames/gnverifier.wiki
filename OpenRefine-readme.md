@@ -12,6 +12,11 @@ This documentation starts at the step where you have already created an OpenRefi
 
 [img]
 
+test:
+
+![image](https://github.com/gnames/gnverifier/assets/12124/454a7b47-a96e-41b5-9d75-c1f22ea9f863)
+
+
 You want to avoid writing over your original data, so you need to create a new column with a copy of the existing names. Use the drop-down arrow at the column with species names to access the `menu > Edit column > Add column based on this column …`
 
 [img]
