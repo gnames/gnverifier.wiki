@@ -10,54 +10,49 @@ Reconciliation endpoint: https://verifier.globalnames.org/api/v1/reconcile
 ## Taxonomic Reconciliation Instructions
 This documentation starts at the step where you have already created an OpenRefine project and have a column of scientific names (e.g., “Verbatim Name” below). If needed, see the documentation linked above to get started with installing OpenRefine and creating a project.
 
-[img]
-
-test:
-
-![image](https://github.com/gnames/gnverifier/assets/12124/454a7b47-a96e-41b5-9d75-c1f22ea9f863)
-
+![OR_GNV_11 26 38](https://github.com/gnames/gnverifier/assets/9805391/a1341603-5079-481d-b4ec-ddc3022eb9eb)
 
 You want to avoid writing over your original data, so you need to create a new column with a copy of the existing names. Use the drop-down arrow at the column with species names to access the `menu > Edit column > Add column based on this column …`
 
-[img]
+![OR_GNV_11 26 50](https://github.com/gnames/gnverifier/assets/9805391/f5df1e5e-b638-45f1-aea5-24740a8125ec)
 
 Give the new column a name, keep GREL as the Language (the default), and leave `‘value’` in the Expression field (the default). A preview of the result will be shown below the Expression box, in the right column. Click `‘OK’`.
 
-[img]
+![OR_GNV_11 27 14](https://github.com/gnames/gnverifier/assets/9805391/ea7d6ca5-5b20-46bb-b1bf-a59580f84633)
 
 Once the new column is created, you can start reconciling. Access the `menu > Reconcile > Start reconciling … `
 
-[img]
+![OR_GNV_11 27 47](https://github.com/gnames/gnverifier/assets/9805391/e5141216-bbdf-4d68-99e7-9331879ff86e)
 
 Click on `‘Add standard service …’`, paste in the URL to the Global Names Verifier reconciliation service (https://verifier.globalnames.org/api/v1/reconcile), and click `‘Add service’`. 
 
-[img]
+![OR_GNV_11 31 03](https://github.com/gnames/gnverifier/assets/9805391/dab1c673-2575-4f3c-a2af-830fab6075ff)
 
 You can leave all the settings in the default for now (as below), but more features are coming soon. `‘Auto-match candidates with high confidence’` should be selected, and you can choose to limit the number of possible matches. Click `‘Start reconciling …’`. 
 
-[img]
+![OR_GNV_11 31 52](https://github.com/gnames/gnverifier/assets/9805391/831f28f0-8057-4a4a-84d8-4bb5005b0956)
 
 You will see the reconciliation tool make progress. Depending on how many records you have, this may take some time. It took way less than one minute to reconcile 459 rows.
 
-[img]
+![OR_GNV_11 32 00](https://github.com/gnames/gnverifier/assets/9805391/586fc5c4-c954-4fde-bfad-5fe08d8535fa)
 
 After the reconciliation process is complete, high-quality match candidates have automatically matched. In the example below, 439 of 459 rows have matched automatically. Reviewing all matches is recommended. You can undo a match by clicking on `‘Choose new match’` for any of the results. 
 
-[img]
+![OR_GNV_11 32 32 crop](https://github.com/gnames/gnverifier/assets/9805391/9320f343-917b-4746-8761-5bb5580dc1ab)
 
 Cases where there are manual match options (multiple names and/or lower-confidence scores) will show up in the Facet/Filter reconciliation judgment `‘none’`. Click on `‘none’` to show only the scientific names that need to be matched manually. 
 
-[img]
+![OR_GNV_11 33 01](https://github.com/gnames/gnverifier/assets/9805391/18f70870-650b-4098-aa98-d9662769ff74)
 
 If you hover your cursor over a potential match, you will see information about the verification source and the match. To select a match, click on the check mark. If you have the same scientific name in multiple rows of your dataset, clicking the double check will make the match for all rows with the same name.
 
 There may be a few cases where your data was not reconciled, and these will be judged as ‘(unreconciled)’. Click `‘(unreconciled)’` to isolate your view to those rows. NOTE: If you leave these unreconciled values in the column, they will be exported as though they were reconciled values. You do not want this! 
 
-[img]
+![OR_GNV_11 44 05](https://github.com/gnames/gnverifier/assets/9805391/2e117cda-f372-4c53-ae3e-7e5f45acc587)
 
 To remove the unreconciled values, access the `menu > Edit cells > Common transforms > To null`. This will convert the values to nulls, or blanks.
 
-[img]
+![OR_GNV_11 44 23](https://github.com/gnames/gnverifier/assets/9805391/a7f041f2-62bd-491d-9bf7-7e3c55280fd5)
 
 You can now export the dataset as a spreadsheet in the format of your choice under the ‘Export’ menu at the top right of the OpenRefine window. 
 
