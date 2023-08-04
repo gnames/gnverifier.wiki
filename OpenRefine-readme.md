@@ -5,6 +5,7 @@ Reconciliation endpoint: https://verifier.globalnames.org/api/v1/reconcile
 
 ## Existing OpenRefine Documentation
 * [OpenRefine user manual](https://openrefine.org/docs)
+* OpenRefine documentation on [reconciliation](https://openrefine.org/docs/manual/reconciling)
 * GBIF documentation about loading data and basic OpenRefine functionality (faceting, editing, etc.): [Use of OpenRefine](https://docs.gbif.org/course-data-mobilization/course-docs/OpenRefine-Exercise3c-EN.pdf)
 
 ## Taxonomic Reconciliation Instructions
