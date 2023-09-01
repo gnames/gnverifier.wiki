@@ -90,4 +90,8 @@ Its graph shows the matching score distribution. Best score to the right, worst 
 
 Sliders on the graph allow to isolate a particular group of matches by score, do manual reconciliation or assign a bulk decision to the whole group (discard it or set it is matched).
 
+![Score Graph ORefine](https://github.com/gnames/gnverifier/assets/12124/e6319bab-c3f5-4a42-9fd9-6926884a0e75)
+
+
+
 -end- 
