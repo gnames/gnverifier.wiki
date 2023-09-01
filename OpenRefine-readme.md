@@ -9,10 +9,15 @@ Reconciliation endpoint: https://verifier.globalnames.org/api/v1/reconcile
 * GBIF documentation about loading data and basic OpenRefine functionality (faceting, editing, etc.): [Use of OpenRefine](https://docs.gbif.org/course-data-mobilization/course-docs/OpenRefine-Exercise3c-EN.pdf)
 
 ## Taxonomic Reconciliation Instructions
+
+### Initial steps
+
 This documentation starts at the step where you have already created an OpenRefine project and have a column of scientific names (e.g., “Verbatim Name” below). If needed, see the documentation linked above to get started with installing OpenRefine and creating a project. Note that `scientific names` with authorship (for example **_Icteranthidium ferrugineum_ (Fabricius, 1787)** vs **_Icteranthidium ferrugineum_**) usually provide more precise reconciliation when using GlobalNames endpoint.
 
 
 ![OR_GNV_11 26 38](https://github.com/gnames/gnverifier/assets/9805391/a1341603-5079-481d-b4ec-ddc3022eb9eb)
+
+### Creating a separate `reconciliation` column
 
 You want to avoid writing over your original data, so you need to create a new column with a copy of the existing names. Use the drop-down arrow at the column with species names to access the `menu > Edit column > Add column based on this column …`
 
@@ -21,6 +26,8 @@ You want to avoid writing over your original data, so you need to create a new c
 Give the new column a name, keep GREL as the Language (the default), and leave `‘value’` in the Expression field (the default). A preview of the result will be shown below the Expression box, in the right column. Click `‘OK’`.
 
 ![OR_GNV_11 27 14](https://github.com/gnames/gnverifier/assets/9805391/ea7d6ca5-5b20-46bb-b1bf-a59580f84633)
+
+### Preparing reconciliation
 
 Once the new column is created, you can start reconciling. Access the `menu > Reconcile > Start reconciling … `
 
@@ -32,15 +39,21 @@ Click on `‘Add standard service …’`, paste in the URL to the Global Names 
 
 You can leave all the settings in the default for now (as below), but more features are coming soon. `‘Auto-match candidates with high confidence’` should be selected, and you can choose to limit the number of possible matches. Click `‘Start reconciling …’`. 
 
+### Filters to remove false positive matches
+
 Optionally you can use `higher_taxon` and `data_source_ids` settings to restrict matches to names whose classification contains a desired
 higher taxon name, or names from particular [data-sources](https://verifier.globalnames.org/data_sources). To make it work add
 columns to your data where every entry contains desired settings.
+
+### Start reconciliation
 
 ![OR_GNV_11 31 52](https://github.com/gnames/gnverifier/assets/9805391/831f28f0-8057-4a4a-84d8-4bb5005b0956)
 
 You will see the reconciliation tool make progress. Depending on how many records you have, this may take some time. It took way less than one minute to reconcile 459 rows.
 
 ![OR_GNV_11 32 00](https://github.com/gnames/gnverifier/assets/9805391/586fc5c4-c954-4fde-bfad-5fe08d8535fa)
+
+### Processing reconciliation results
 
 After the reconciliation process is complete, high-quality match candidates have automatically matched. In the example below, 439 of 459 rows have matched automatically. Reviewing all matches is recommended. You can undo a match by clicking on `‘Choose new match’` for any of the results. 
 
@@ -62,7 +75,7 @@ To remove the unreconciled values, access the `menu > Edit cells > Common transf
 
 You can now export the dataset as a spreadsheet in the format of your choice under the ‘Export’ menu at the top right of the OpenRefine window. 
 
-### `Best cadidate's score` filter
+### `Best candidate's score` filter
 
 It is very beneficial to understand the `Best Candidate's Score` filter that should appear on the left when reconciliation finishes.
 Its graph shows the matching score distribution. Best score to the right, worst score to the left. The score would be clastered into six groups:
