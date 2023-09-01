@@ -80,7 +80,7 @@ You can now export the dataset as a spreadsheet in the format of your choice und
 It is very beneficial to understand the `Best Candidate's Score` filter that should appear on the left when reconciliation finishes.
 Its graph shows the matching score distribution. Best score to the right, worst score to the left. The score would be clastered into six groups:
 
-1. Canonical form of a name matched exactly, authorship matched well, data came from sources are known to have some curation (AUTOMATCH).
+1. Canonical form of a name matched exactly, authorship matched well, data came from sources that are known to have some curation (these names normally match automatically).
 2. Canonical form of a name matched exactly, authorship matched well, but the source is of an unknown quality.
 3. Canonical form matched, but not authorship.
 4. Canonical form matched imperfectly (fuzzy matching).
