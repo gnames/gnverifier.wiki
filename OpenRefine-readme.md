@@ -102,3 +102,15 @@ Sliders on the graph allow to isolate a particular group of results by score, do
 
 ![Score Graph ORefine](https://github.com/gnames/gnverifier/assets/12124/e6319bab-c3f5-4a42-9fd9-6926884a0e75)
 
+### Add more data for reconciled names
+
+It is possible to get additional information for matched results. Add new columns from the column of resolved results:
+
+![image](https://github.com/gnames/gnverifier/assets/12124/5832c7e1-2327-4009-86e9-80d21633773b)
+
+Select additional data from the list of available properties.
+
+![image](https://github.com/gnames/gnverifier/assets/12124/97426f6d-7daa-4fb3-9c40-e088003e469c)
+
+
+
