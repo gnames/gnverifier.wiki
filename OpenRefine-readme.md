@@ -39,13 +39,13 @@ Click on `‘Add standard service …’`, paste in the URL to the Global Names 
 
 You can leave all the settings in the default for now (as below), but more features are coming soon. `‘Auto-match candidates with high confidence’` should be selected, and you can choose to limit the number of possible matches. Click `‘Start reconciling …’`. 
 
+![OR_GNV_11 31 52](https://github.com/gnames/gnverifier/assets/9805391/831f28f0-8057-4a4a-84d8-4bb5005b0956)
+
 ### Filters to remove false positive matches
 
 Optionally you can use `higher_taxon` and `data_source_ids` settings to restrict matches to names whose classification contains a desired
 higher taxon name, or names from particular [data-sources](https://verifier.globalnames.org/data_sources). To make it work add
 columns to your data where every entry contains desired settings.
-
-![OR_GNV_11 31 52](https://github.com/gnames/gnverifier/assets/9805391/831f28f0-8057-4a4a-84d8-4bb5005b0956)
 
 ### Start reconciliation
 
