@@ -45,13 +45,13 @@ Optionally you can use `higher_taxon` and `data_source_ids` settings to restrict
 higher taxon name, or names from particular [data-sources](https://verifier.globalnames.org/data_sources). To make it work add
 columns to your data where every entry contains desired settings.
 
+![OR_GNV_11 32 00](https://github.com/gnames/gnverifier/assets/9805391/586fc5c4-c954-4fde-bfad-5fe08d8535fa)
+
 ### Start reconciliation
 
 ![OR_GNV_11 31 52](https://github.com/gnames/gnverifier/assets/9805391/831f28f0-8057-4a4a-84d8-4bb5005b0956)
 
 You will see the reconciliation tool make progress. Depending on how many records you have, this may take some time. It took way less than one minute to reconcile 459 rows.
-
-![OR_GNV_11 32 00](https://github.com/gnames/gnverifier/assets/9805391/586fc5c4-c954-4fde-bfad-5fe08d8535fa)
 
 ### Processing reconciliation results
 
