@@ -112,7 +112,9 @@ Select additional data from the list of available properties.
 
 ![image](https://github.com/gnames/gnverifier/assets/12124/97426f6d-7daa-4fb3-9c40-e088003e469c)
 
-## Processing names using `gnparser`
+## Processing names using `gnparser` for Wikidata reconciliation
+
+Wikidata endpoint: `https://wikidata.reconci.link/en/api`
 
 In case if reconciliation via Wikidata endpoint is desirable, we have to use a canonical form of a name (without authorship).
 When such a scientific name contains authorship, it is possible to transform such names using `gnparser` API.
