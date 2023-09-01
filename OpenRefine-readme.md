@@ -78,7 +78,7 @@ You can now export the dataset as a spreadsheet in the format of your choice und
 ### `Best candidate's score` filter
 
 It is very beneficial to understand the `Best Candidate's Score` filter that should appear on the left when reconciliation finishes.
-Its graph shows the matching score distribution. Best score to the right, worst score to the left. The score would be clastered into six groups:
+Its graph shows the matching score distribution. Best score to the right, worst score to the left. The score would be clustered into seven groups:
 
 1. Canonical form of a name matched exactly, authorship matched well, data came from sources that are known to have some curation (these names normally match automatically).
 2. Canonical form of a name matched exactly, authorship matched well, but the source is of an unknown quality.
@@ -88,10 +88,7 @@ Its graph shows the matching score distribution. Best score to the right, worst 
 6. Canonical form matched at the level of species imperfectly (fuzzy matching).
 7. Canonical form matched only at the level of genus.
 
-Sliders on the graph allow to isolate a particular group of matches by score, do manual reconciliation or assign a bulk decision to the whole group (discard it or set it is matched).
+Sliders on the graph allow to isolate a particular group of results by score, do manual reconciliation or assign a bulk decision to the whole group (discard it or set it as matched).
 
 ![Score Graph ORefine](https://github.com/gnames/gnverifier/assets/12124/e6319bab-c3f5-4a42-9fd9-6926884a0e75)
 
-
-
--end- 
