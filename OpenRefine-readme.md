@@ -142,7 +142,4 @@ In the Expression field put `parseJson(value)[0]["canonical"]["simple"]`
 
 This new column will now have canonical form of names and can be used for reconciliation via Wikidata.
 
-
-
-
-
+![image](https://github.com/gnames/gnverifier/assets/12124/dd7c70f1-673a-45c3-8317-384058ec3f60)
