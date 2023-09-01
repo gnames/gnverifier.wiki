@@ -47,6 +47,16 @@ Optionally you can use `higher_taxon` and `data_source_ids` settings to restrict
 higher taxon name, or names from particular [data-sources](https://verifier.globalnames.org/data_sources). To make it work add
 columns to your data where every entry contains desired settings.
 
+![image](https://github.com/gnames/gnverifier/assets/12124/b56c7931-8599-4226-b82e-2368b95ba53f)
+![image](https://github.com/gnames/gnverifier/assets/12124/baae88e0-b38b-4d31-a1cf-eacfae0f8fd5)
+![image](https://github.com/gnames/gnverifier/assets/12124/ab3b7d8a-81d0-4b24-aa15-3f10dcffb324)
+
+
+When columns are created add filters at the reconciliation settings window
+
+![image](https://github.com/gnames/gnverifier/assets/12124/a211cd20-fc8a-411f-bd9c-f8fcfd788de3)
+
+
 ### Start reconciliation
 
 ![OR_GNV_11 32 00](https://github.com/gnames/gnverifier/assets/9805391/586fc5c4-c954-4fde-bfad-5fe08d8535fa)
