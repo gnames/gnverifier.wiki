@@ -9,7 +9,8 @@ Reconciliation endpoint: https://verifier.globalnames.org/api/v1/reconcile
 * GBIF documentation about loading data and basic OpenRefine functionality (faceting, editing, etc.): [Use of OpenRefine](https://docs.gbif.org/course-data-mobilization/course-docs/OpenRefine-Exercise3c-EN.pdf)
 
 ## Taxonomic Reconciliation Instructions
-This documentation starts at the step where you have already created an OpenRefine project and have a column of scientific names (e.g., “Verbatim Name” below). If needed, see the documentation linked above to get started with installing OpenRefine and creating a project.
+This documentation starts at the step where you have already created an OpenRefine project and have a column of scientific names (e.g., “Verbatim Name” below). If needed, see the documentation linked above to get started with installing OpenRefine and creating a project. Note that `scientific names` with authorship (for example **_Icteranthidium ferrugineum_ (Fabricius, 1787)** vs **_Icteranthidium ferrugineum_**) usually provide more precise reconciliation when using GlobalNames endpoint.
+
 
 ![OR_GNV_11 26 38](https://github.com/gnames/gnverifier/assets/9805391/a1341603-5079-481d-b4ec-ddc3022eb9eb)
 
