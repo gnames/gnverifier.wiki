@@ -1,6 +1,8 @@
 # Reconciling taxonomic names in OpenRefine via Global Names
 _Version 0.2_ | 2023-09-01
 
+@amandawhitmire, @dimus
+
 Reconciliation endpoint: https://verifier.globalnames.org/api/v1/reconcile
 
 ## Existing OpenRefine Documentation
