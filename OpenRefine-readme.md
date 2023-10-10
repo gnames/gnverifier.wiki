@@ -112,7 +112,8 @@ It is possible to get additional information for matched results. Add new column
 
 Select additional data from the list of available properties.
 
-![image](https://github.com/gnames/gnverifier/assets/12124/97426f6d-7daa-4fb3-9c40-e088003e469c)
+![image](https://github.com/gnames/gnverifier/assets/12124/109c1237-cf01-4651-ace4-42ee863b7d49)
+
 
 ## Processing names using `gnparser` for Wikidata reconciliation
 
