@@ -5,6 +5,8 @@ Contributors: @amandawhitmire, @dimus
 
 Reconciliation endpoint: https://verifier.globalnames.org/api/v1/reconcile
 
+Video tutorial: http://opendata.globalnames.org/video/gnverifier-openrefine.mp4
+
 ## Existing OpenRefine Documentation
 * [OpenRefine user manual](https://openrefine.org/docs)
 * OpenRefine documentation on [reconciliation](https://openrefine.org/docs/manual/reconciling)
