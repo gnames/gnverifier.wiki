@@ -7,6 +7,10 @@ Reconciliation endpoint: https://verifier.globalnames.org/api/v1/reconcile
 
 Video tutorial: http://opendata.globalnames.org/video/gnverifier-openrefine.mp4
 
+Project file from the video tutorial (use `Import Project` in OpenRefine)
+[paleo-names-for-demo-20231102-csv.openrefine.tar.gz](https://github.com/gnames/gnverifier/files/14487913/paleo-names-for-demo-20231102-csv.openrefine.tar.gz)
+
+
 ## Existing OpenRefine Documentation
 * [OpenRefine user manual](https://openrefine.org/docs)
 * OpenRefine documentation on [reconciliation](https://openrefine.org/docs/manual/reconciling)
