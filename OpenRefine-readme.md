@@ -9,6 +9,7 @@ Video tutorial: http://opendata.globalnames.org/video/gnverifier-openrefine.mp4
 
 CSV file from the video tutorial (use `Create Project` in OpenRefine) 
 [paleo-names-for-demo-20231102.csv](https://github.com/gnames/gnverifier/files/15262368/paleo-names-for-demo-20231102.csv)
+
 Project file from the video tutorial (use `Import Project` in OpenRefine)
 [paleo-names-for-demo-20231102-csv.openrefine.tar.gz](https://github.com/gnames/gnverifier/files/14487913/paleo-names-for-demo-20231102-csv.openrefine.tar.gz)
 
