@@ -16,6 +16,8 @@ Project file from the video tutorial (use `Import Project` in OpenRefine)
 ## Existing OpenRefine Documentation
 * [OpenRefine user manual](https://openrefine.org/docs)
 * OpenRefine documentation on [reconciliation](https://openrefine.org/docs/manual/reconciling)
+* [OpenRefine Reconciliation Service](https://www.w3.org/community/reports/reconciliation/CG-FINAL-specs-0.2-20230410/)
+* [OpenRefine Services Registry](https://reconciliation-api.github.io/testbench/#/)
 * GBIF documentation about loading data and basic OpenRefine functionality (faceting, editing, etc.): [Use of OpenRefine](https://docs.gbif.org/course-data-mobilization/course-docs/OpenRefine-Exercise3c-EN.pdf)
 
 ## Taxonomic Reconciliation Instructions
